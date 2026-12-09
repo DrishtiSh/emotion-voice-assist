@@ -1,0 +1,8 @@
+{
+  "weights": {
+    "effnet_seed100": 0.3,
+    "effnet_seed42": 0.3,
+    "resnet": 0.4
+  },
+  "validation_accuracy": 0.7046
+}

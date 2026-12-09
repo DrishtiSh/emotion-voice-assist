@@ -1,0 +1,34 @@
+# Datasets: never commit (licences forbid redistribution)
+train/
+train_split/
+val/
+test/
+raf-db/
+classimbalance/
+*.csv
+*.jpg
+*.jpeg
+*.png
+*.zip
+
+# Trained models: publish via GitHub Releases instead
+models/*.keras
+models/*.h5
+!models/class_indices.json
+
+# Generated results: keep only the final metrics
+results/*
+!results/metrics.json
+
+# Python
+venv/
+venv*/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
