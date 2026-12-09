@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/eb77d4f1-3174-4a8d-a74a-7db5bdccf6c4
+
 # Emotion Voice Assist
 
 Assistive facial emotion recognition for visually impaired people. A webcam finds the face of the person in front of the user, an ensemble of deep learning models recognises their facial expression, and the result is spoken aloud ("The person looks happy"), so the user can follow non-verbal cues in a conversation.
