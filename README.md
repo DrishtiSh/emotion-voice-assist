@@ -88,7 +88,8 @@ pip install -r requirements.txt
 **Use the trained models:** download the `.keras` files from the [Releases](../../releases) page into `models/`, then:
 
 ```bash
-python realtime.py                # press q to quit
+python realtime.py                      # webcam; press q to quit
+python realtime.py --source clip.mp4    # or a video file
 ```
 
 `realtime.py` reads the ensemble weights from `models/ensemble_weights.json` (included in the repository; `ensemble.py` recreates it).
